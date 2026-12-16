@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ôn Tập Cuối Kì I - Lịch Sử 10</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>ÔN TẬP CUỐI HỌC KÌ I - LỊCH SỬ 10</h1>
+    <p>Trường THPT Tứ Kỳ II • Năm học 2026 - 2027</p>
+</header>
+
+<!-- Thanh thống kê tiến trình cố định -->
+<div class="sticky-stats">
+    <div class="stats-container">
+        <div class="stat-badges">
+            <div class="badge badge-total">📝 Đã làm: <span id="stat-done">0</span>/<span id="stat-total">0</span></div>
+            <div class="badge badge-correct">✅ Đúng: <span id="stat-correct">0</span></div>
+            <div class="badge badge-wrong">❌ Sai: <span id="stat-wrong">0</span></div>
+        </div>
+        <button class="btn-reset" onclick="resetQuiz()">🔄 Làm lại từ đầu</button>
+    </div>
+    <div class="progress-wrapper">
+        <div class="progress-fill" id="progress-bar"></div>
+    </div>
+</div>
+
+<div class="container">
+    <h2 class="section-title">PHẦN I: TRẮC NGHIỆM NHIỀU LỰA CHỌN (40 Câu)</h2>
+    <div id="part1-container"></div>
+
+    <h2 class="section-title">PHẦN II: TRẮC NGHIỆM ĐÚNG - SAI (8 Câu / 32 Ý)</h2>
+    <div id="part2-container"></div>
+
+    <!-- Bảng tổng kết cuối trang -->
+    <div class="summary-box">
+        <h2>📊 BẢNG THỐNG KÊ KẾT QUẢ ÔN TẬP</h2>
+        <p>Hệ thống tự động cập nhật ngay sau mỗi câu bạn chọn đáp án.</p>
+        <div class="summary-grid">
+            <div class="summary-item">
+                Tiến độ hoàn thành
+                <span id="sum-percent" style="color: #4f46e5;">0%</span>
+            </div>
+            <div class="summary-item" style="background: #dcfce7; border-color: #86efac;">
+                Tổng số ý đúng
+                <span id="sum-correct" style="color: #15803d;">0</span>
+            </div>
+            <div class="summary-item" style="background: #fee2e2; border-color: #fca5a5;">
+                Tổng số ý sai
+                <span id="sum-wrong" style="color: #b91c1c;">0</span>
+            </div>
+            <div class="summary-item">
+                Tỉ lệ chính xác
+                <span id="sum-accuracy" style="color: #0284c7;">0%</span>
+            </div>
+        </div>
+        <button class="btn-reset" style="padding: 12px 24px; font-size: 1rem;" onclick="resetQuiz()">🔄 Xóa kết quả & Luyện tập lại</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
